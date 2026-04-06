@@ -13,9 +13,7 @@ from openai import OpenAI
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-anthropic_client = anthropic.Anthropic(api_key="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")
-openai_client    = OpenAI(api_key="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")
-TELEGRAM_TOKEN   = "8564737140:AAFBdNHVEFaSqQfhPXfSn8U6vCOpSybp8yM"
+
 
 # ─────────────────────────────────────────────
 # ПРОМПТЫ ПОМОЩНИКОВ
